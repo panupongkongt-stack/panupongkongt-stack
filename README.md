@@ -39,24 +39,24 @@ I'm a second-year Information Technology student at **Kasetsart University, Kamp
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/YOUR_USERNAME/REPO_NAME">Project name</a></h3>
+      <h3><a href="https://github.com/panupongkongt-stack/REPO_NAME">Project name</a></h3>
       <p>One or two sentences: what it does and what you learned building it.</p>
       <sub><code>C</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/YOUR_USERNAME/REPO_NAME">Project name</a></h3>
+      <h3><a href="https://github.com/panupongkongt-stack/REPO_NAME">Project name</a></h3>
       <p>One or two sentences: what it does and what you learned building it.</p>
       <sub><code>HTML</code> · <code>CSS</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/YOUR_USERNAME/REPO_NAME">Project name</a></h3>
+      <h3><a href="https://github.com/panupongkongt-stack/REPO_NAME">Project name</a></h3>
       <p>One or two sentences: what it does and what you learned building it.</p>
       <sub><code>Python</code> · <code>SQL</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/YOUR_USERNAME/REPO_NAME">Project name</a></h3>
+      <h3><a href="https://github.com/panupongkongt-stack/REPO_NAME">Project name</a></h3>
       <p>One or two sentences: what it does and what you learned building it.</p>
       <sub><code>Node.js</code></sub>
     </td>
