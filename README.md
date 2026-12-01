@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Panupong Kongthong, IT student at Kasetsart University" width="100%" />
+<img src="header.svg" alt="Panupong Kongthong, IT student at Kasetsart University" width="100%" />
 
 <br/>
 
@@ -11,9 +11,9 @@
 
 <br/><br/>
 
-<img src="assets/card-learning.svg" alt="Learning: C, Python, SQL, Node.js" width="32%" />
-<img src="assets/card-building.svg" alt="Building: web pages and course projects" width="32%" />
-<img src="assets/card-goal.svg" alt="Goal: a portfolio of real projects" width="32%" />
+<img src="card-learning.svg" alt="Learning: C, Python, SQL, Node.js" width="32%" />
+<img src="card-building.svg" alt="Building: web pages and course projects" width="32%" />
+<img src="card-goal.svg" alt="Goal: a portfolio of real projects" width="32%" />
 
 </div>
 
